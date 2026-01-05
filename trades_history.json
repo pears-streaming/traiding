@@ -1,0 +1,12 @@
+{
+    "trades": [
+        {
+            "symbol": "AAPL",
+            "entry_price": 150.0,
+            "exit_price": 271.010009765625,
+            "quantity": 10,
+            "pnl": 1210.10009765625,
+            "timestamp": "2026-01-03T22:39:09.849319"
+        }
+    ]
+}
